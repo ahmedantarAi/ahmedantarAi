@@ -17,7 +17,7 @@ I build practical AI engineering tools that solve real workflow bottlenecks—fr
 ## University Best Project Winners (AASTMT CCIT · Fall 2026)
 
 - **[EV Charging Station Booking & Maintenance System](https://github.com/ahmedantarAi/EV-Charging-Station-Oracle-APEX) (CIS2101):** 16-table 3NF Oracle Database, 10+ PL/SQL objects, and Oracle APEX 26.2 app with 3 isolated RBAC portals (Customer, Technician, Manager), live charging simulator, Cairo peak tariffs, and automated 14% VAT invoicing.
-- **[EcoPulse - Smart Home Energy & Solar Manager](https://github.com/ahmedantarAi/Smart-Home-Energy-Manager) (CCS2303):** 18-class Java 17 & JavaFX desktop simulator aligned with UN SDG 7 featuring 24-hour solar/LFP battery/grid dispatch, 40% reserve protection, atomic persistence, and **16/16 JUnit 5 tests**.
+- **[EcoPulse - Smart Home Energy & Solar Manager](https://github.com/ahmedantarAi/Smart-Home-Energy-Manager) (CCS2303):** 18-class Java 21 & JavaFX 21 desktop simulator aligned with UN SDG 7 featuring 24-hour solar/LFP battery/grid dispatch, 40% reserve protection, atomic persistence, and **16/16 JUnit 5 tests**.
 - **[Digital Logic Music Player with LEDs](https://github.com/ahmedantarAi/Digital-Logic-Music-Player-VHDL) (CCS2102):** Microcontroller-free pure 74LS TTL hardware sequencer paired with a cycle-accurate structural VHDL digital twin verified in NI Multisim & GHDL.
 
 ## Tech Stack
